@@ -1,0 +1,9 @@
+export enum Status {
+  PENDING = 'PENDING',
+  PAID = 'PAID',
+  DECLINED = 'DECLINED',
+  FAILED = 'FAILED',
+  CANCELLED = 'CANCELLED',
+  EXPIRED = 'EXPIRED',
+  REFUNDED = 'REFUNDED',
+}
